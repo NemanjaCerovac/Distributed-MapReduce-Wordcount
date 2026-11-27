@@ -36,8 +36,8 @@ The program prints the word frequencies in CSV format and shuts down the workers
 
 Two text files are included for testing with larger inputs:
 
-- `book_1.txt` — *Middlemarch* by George Eliot.
-- `book_2.txt` — *Frankenstein* by Mary Shelley.
+- `book_1.txt` — Middlemarch by George Eliot.
+- `book_2.txt` — Frankenstein by Mary Shelley.
 
 
 Both texts are sourced from Project Gutenberg. Their original attribution and license notices are retained in the text files.
